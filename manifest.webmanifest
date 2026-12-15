@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "PROJECT TYCOON 3D",
+  "short_name": "Tycoon",
+  "description": "Construye tu imperio en Capital City.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#101812",
+  "theme_color": "#101812",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
