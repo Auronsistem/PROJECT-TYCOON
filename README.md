@@ -1,6 +1,6 @@
 # PROJECT TYCOON
 
-Prototipo web de simulación empresarial creado por Banano Studio.
+Prototipo web de simulación empresarial creado por NEXOTHIC.
 
 ## Ejecutar
 Abre `index.html` en un navegador moderno o despliega el repositorio en Vercel.
